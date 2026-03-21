@@ -11,7 +11,11 @@ This blog is an automated daily resource for AI Product Managers at every stage 
 **What you'll find here:**
 - Short, actionable articles (under 500 words) posted daily
 - Structured roadmaps for beginner, advanced, and expert AI PMs
-- Topics covering AI strategy, tooling, metrics, ethics, and more
+- In-depth coverage of AI strategy, product-market fit, model selection, and scaling
+- Practical guides on metrics, success measures, and AI product evaluation
+- Best practices for managing AI teams, ethics, bias detection, and responsible AI
+- Deep dives into LLMs, multimodal AI, agent-based systems, and emerging AI technologies
+- Real-world case studies and competitive analysis in AI products
 
 **How it works:**
 Articles are generated daily using a small language model (Microsoft Phi-3.5-mini) running via GitHub Actions — making this a fully automated, self-updating knowledge resource hosted entirely on GitHub.

@@ -11,6 +11,7 @@ import datetime
 import re
 import sys
 from pathlib import Path
+from dotenv import load_dotenv
 
 try:
     from openai import OpenAI
@@ -130,9 +131,10 @@ def already_posted_today(queue):
 
 
 def main():
+    load_dotenv()
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
-        print("GITHUB_TOKEN not set")
+        print("GITHUB_TOKEN not set. Set it via environment variable or .env file.")
         sys.exit(1)
 
     queue = load_queue()
@@ -159,6 +161,7 @@ def main():
     front_matter = build_front_matter(topic["title"], topic["level"], today)
     full_post = front_matter + "\n" + content + "\n"
 
+    filepath.parent.mkdir(parents=True, exist_ok=True)
     filepath.write_text(full_post)
     print(f"Wrote: {filepath}")
 
